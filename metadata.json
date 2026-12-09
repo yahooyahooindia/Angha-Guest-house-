@@ -1,0 +1,6 @@
+{
+  "name": "Anagha Guest House",
+  "description": "Anagha Guest House – A Welcoming Stay for families and pilgrims in Subramanya, Karnataka. Enquire about Double Bed, Triple Bed, and Four Bed rooms on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
